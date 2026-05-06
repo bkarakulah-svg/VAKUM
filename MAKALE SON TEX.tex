@@ -1,0 +1,366 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{hyperref}
+\usepackage{authblk}
+
+\title{From Nothing to the Universe:\\A Model of Absolute Vacuum, Phase Transitions, and Cosmic Origins}
+\author{B"ulent Karak"ulah}
+\date{May 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This work aims to transform the classical philosophical question ``Why is there something rather than nothing?'' into a physically modelled problem within quantum cosmology. The key assumption is that ontological nothingness and physical emptiness must be sharply distinguished. In particular, it is postulated that a state of physical ``nothingness'' in which no energy, no geometry, and no laws exist is impossible within modern physics. Instead, physical ``nothingness'' is identified with an Absolute Vacuum Phase (Phase--1): a state with defined space--time topology, no classical matter or radiation, no field excitations, but a strictly positive, homogeneous vacuum energy density $\rho_0>0$. Ontological nothingness is treated as a metaphysical concept and is not directly modelled.
+
+On this basis, the origin of the universe is described as a three--stage process: (i) Phase--1: Absolute Vacuum Phase (the metastable initial state dominated by $\rho_0$), (ii) Phase--2: Quantum Vacuum Phase (a regime where quantum fields are defined and virtual and real particles can be created), and (iii) the present universe (the classical limit of Phase--2, with matter + radiation + dark energy as in a $\Lambda$CDM--like cosmology). The Phase--1 $\rightarrow$ Phase--2 transition is treated as a quantum phase transition with finite probability, formulated via the Wheeler--DeWitt (WDW) equation, Vilenkin--type global tunnelling, Coleman--De~Luccia (CDL) vacuum decay, and loop quantum cosmology (LQC) corrections. The model does not claim that the transition is necessary; rather, Phase--1 is interpreted as a metastable vacuum that can decay to Phase--2 through these processes. Energy conservation is discussed not in terms of a globally conserved ``total energy'', but within the framework of the Hamiltonian constraint $\mathcal{H}_{\text{geom}} + \mathcal{H}_{\text{matter}} = 0$ in General Relativity.
+
+Planck 2018--2020 observations are used to check the numerical consistency of the model's energy budget with the measured values of $\Omega_\Lambda$, $\Omega_m$, and $\Omega_k$; this consistency is not interpreted as a direct verification of the model, but as the absence of an obvious conflict with current cosmological data.
+\end{abstract}
+
+\section{Introduction}
+
+In its classical philosophical form, the question ``Why is there something rather than nothing?'' targets the ontological distinction between being and nothingness. Modern physics, however, is not designed to address ontological nothingness directly; instead, it describes the evolution of mathematically well--defined physical states under specified dynamical laws.
+
+For this reason, the present work does not attempt to model ontological nothingness. Rather, it introduces a specific physical substitute: an Absolute Vacuum Phase (Phase--1), defined as a state with (i) a specified space--time topology, (ii) no classical matter or radiation, (iii) no field excitations, and (iv) a constant, positive vacuum energy density $\rho_0>0$. If the universe did not exist eternally but has some kind of ``beginning'', it is argued that this beginning cannot be described as a physical state with strictly zero energy, no geometry, and no laws at all. Quantum theories and observational cosmology suggest that even ``empty space'' carries zero--point fluctuations and energy.
+
+The central axiomatic hypothesis of this work is therefore:
+
+\medskip
+\noindent
+\textbf{Hypothesis 1.} Physical nothingness does not exist as a state of absolute non--being; instead, the earliest physically meaningful state is an Absolute Vacuum Phase (Phase--1) with vacuum energy density $\rho_0>0$.
+\medskip
+
+On this basis, the early universe is described by the chain
+\begin{equation*}
+  \text{Phase--1 (Absolute Vacuum)} \;\rightarrow\;
+  \text{Phase--2 (Quantum Vacuum)} \;\rightarrow\;
+  \text{Classical $\Lambda$CDM--like universe},
+\end{equation*}
+
+and the rest of the paper develops the mathematical and conceptual structure of this chain.
+
+\section{Nothingness, Physical Vacuum, and the Initial Condition}
+
+\subsection{Ontological nothingness vs.
+physical vacuum}
+
+In quantum field theory (QFT), the vacuum is not ``nothing'': it is the ground state of quantum fields, with non--zero zero--point energy and fluctuations. Even Minkowski space is filled with virtual particle--antiparticle pairs and vacuum fluctuations. In contrast, ontological nothingness refers to a hypothetical state in which no space--time manifold, no fields, and no laws of physics exist at all.
+
+In this work the following distinction is adopted:
+
+\begin{itemize}
+  \item Ontological nothingness: a metaphysical notion of absolute non--being; not modelled by physical equations.
+  \item Physical ``nothingness'' (as used here): the Absolute Vacuum Phase (Phase--1), defined as a physically meaningful state with space--time topology, but no matter, no radiation, no field excitations, and a constant positive vacuum energy density $\rho_0>0$.
+\end{itemize}
+
+Thus, the popular phrase ``universe from nothing'' is reinterpreted as:
+
+\begin{quote}
+The universe did not emerge from ontological nothingness, but from a physically defined Absolute Vacuum Phase (Phase--1) with vacuum energy $\rho_0$, followed by a transition to a quantum vacuum regime (Phase--2) and eventually to the classical universe.
+\end{quote}
+
+\subsection{Impossibility of physical nothingness and necessity of vacuum}
+
+Quantum theory makes it difficult to define a state with strictly zero energy and no fluctuations. The Heisenberg uncertainty relation $\Delta E\,\Delta t \ge \hbar/2$ suggests that a perfectly static $E=0$ configuration over infinite time is problematic as a physical state. Moreover, quantum field theory and cosmology indicate that even ``empty'' space carries non--zero vacuum energy and fluctuations.
+
+On these grounds, the following axioms are posited:
+
+\begin{enumerate}
+  \item If the universe has a ``beginning'', this beginning cannot be a physical state of absolute nothingness.
+  \item Physical ``nothingness'' must at least include a space--time structure and a non--vanishing vacuum energy density.
+  \item The initial physical state is therefore modelled as an Absolute Vacuum Phase (Phase--1) with constant $\rho_0>0$.
+\end{enumerate}
+
+Hence, in this model
+
+\begin{equation*}
+  \text{``Nothing''} \equiv \text{Absolute Vacuum Phase (Phase--1)}
+\end{equation*}
+
+is not a statement about metaphysics, but an explicit modelling choice that replaces ontological nothingness with a mathematically defined vacuum state.
+
+\section{Phase--1: Technical Definition of the Absolute Vacuum Phase}
+
+Phase--1 is now defined both at the classical and quantum levels.
+
+\subsection{Physical content and assumptions}
+
+Phase--1 is characterised by the following assumptions:
+
+\begin{itemize}
+  \item The space--time topology is specified (for example $S^3$ or $\mathbb{R}^3$).
+  \item There are no classical field excitations: $\phi = 0$, $\pi_\phi = 0$.
+  \item The energy density is a single constant parameter: $\rho_0 = \text{const} > 0$.
+  \item This energy is not associated with classical matter or radiation; it is interpreted as Absolute Vacuum Energy or pre--vacuum density.
+  \item A preferred time parameter is not introduced at the fundamental level; instead, the dynamics obey the Hamiltonian constraint
+  \begin{equation*}
+    \mathcal{H}_{\text{total}} = \mathcal{H}_{\text{geom}} + \mathcal{H}_{\text{vac}} = 0,
+    \qquad
+    \mathcal{H}_{\text{vac}} = \rho_0 a^3,
+  \end{equation*}
+  where $a$ is the scale factor.
+\end{itemize}
+
+\subsection{Classical geometry: empty de Sitter phase}
+
+At the classical level, Phase--1 is represented by an empty de Sitter solution of Einstein's equations with a cosmological constant $\Lambda_0$:
+
+\begin{equation*}
+  G_{\mu\nu} + \Lambda_0 g_{\mu\nu} = 0,
+  \qquad
+  \Lambda_0 = 8\pi G \rho_0 > 0.
+\end{equation*}
+
+Using a homogeneous and isotropic FLRW ansatz,
+
+\begin{equation*}
+  \mathrm{d}s^2
+  = -N^2 \mathrm{d}t^2 + a^2(t)\,\gamma_{ij}\,\mathrm{d}x^i\mathrm{d}x^j,
+\end{equation*}
+
+with $\gamma_{ij}$ a constant--curvature spatial metric ($k=0$ or $k=+1$), the solution family is an empty de Sitter universe:
+
+\begin{equation*}
+  a(t) \propto e^{H_0 t},
+  \qquad
+  H_0^2 = \frac{\Lambda_0}{3}
+  = \frac{8\pi G}{3}\,\rho_0.
+\end{equation*}
+
+By analytically continuing to Euclidean ``time'' $\tau \to \mathrm{i}\tau_E$, Phase--1 may also be interpreted as a ``pre--time'' Euclidean vacuum configuration, facilitating tunnelling descriptions.
+
+\subsection{Minisuperspace Wheeler--DeWitt formulation}
+
+In a minisuperspace approach, the only dynamical degree of freedom is the scale factor $a$ with conjugate momentum $p_a$. The Hamiltonian constraint is
+
+\begin{equation*}
+  \mathcal{H}
+  = -\frac{p_a^2}{2M(a)} + U(a) = 0,
+  \qquad
+  U(a) = -a^2 + \Lambda_0 a^4.
+\end{equation*}
+
+Upon quantisation, $p_a\to -\mathrm{i}\hbar\,\partial/\partial a$, leading to the Wheeler--DeWitt equation
+
+\begin{equation*}
+  \left[
+    -\hbar^2\frac{\partial^2}{\partial a^2}
+    + U(a)
+  \right]\Psi(a) = 0.
+\end{equation*}
+
+In this potential:
+
+\begin{itemize}
+  \item For small $a$, $U(a)>0$: this region is classically forbidden and defines a tunnelling barrier.
+  \item For large $a$, $U(a)<0$: classical expansion is allowed.
+\end{itemize}
+
+The Phase--1 wave function $\Psi_{F1}(a)$ is defined as the solution of this equation that contains only the $\Lambda_0$ term and satisfies a tunnelling--type boundary condition at small $a$. At this stage, no classical time parameter is defined; the only free parameter of the system is $\rho_0$ (or equivalently $\Lambda_0$).
+
+\section{Phase--1 to Phase--2 Transition Mechanisms}
+
+The transition from Phase--1 to Phase--2 is interpreted as a quantum phase transition from an absolute vacuum state to a quantum vacuum state in which fields and excitations are dynamically relevant. Three broad classes of mechanisms are considered: (i) global tunnelling (Vilenkin--type) in minisuperspace, (ii) local vacuum decay via Coleman--De~Luccia instantons, and (iii) tunnelling modified by loop quantum cosmology effects.
+
+\subsection{Global tunnelling probability $P_{\mathrm{tun}}(\rho_0)$}
+
+With the WDW potential
+
+\begin{equation*}
+  U(a;\rho_0)
+  = a^2 - \frac{8\pi G}{3}\,\rho_0 a^4,
+\end{equation*}
+
+the WKB approximation yields a tunnelling probability of the form
+
+\begin{equation*}
+  P_{\mathrm{tun}}(\rho_0)
+  \sim \exp\!\left[-2 S(\rho_0)\right],
+\end{equation*}
+
+where
+
+\begin{equation*}
+  S(\rho_0)
+  \equiv \int_0^{a_c}\sqrt{U(a;\rho_0)}\,\mathrm{d}a,
+  \qquad
+  a_c = \sqrt{\frac{3}{8\pi G\rho_0}},
+\end{equation*}
+
+is the integral over the classically forbidden region and $a_c$ satisfies $U(a_c)=0$. As $\rho_0$ increases, the barrier becomes narrower and lower, so $S(\rho_0)$ decreases and $P_{\mathrm{tun}}(\rho_0)$ increases. In the limit $\rho_0\to0$, $S(\rho_0)\to\infty$, implying $P_{\mathrm{tun}}(\rho_0)\to0$.
+
+In many treatments, this behaviour is conveniently encapsulated in an approximate expression involving the Euclidean instanton action:
+
+\begin{equation*}
+  P_{\mathrm{tun}}(\rho_0)
+  \approx \exp\!\left(-\frac{3\pi}{G\Lambda_0}\right),
+  \qquad
+  \Lambda_0 = 8\pi G\rho_0.
+\end{equation*}
+
+This suggests that a larger Absolute Vacuum Energy $\rho_0$ enhances the probability for a universe--creating tunnelling event, while a vanishing $\rho_0$ corresponds to an extremely stable Phase--1.
+
+\subsection{Local nucleation: CDL decay rate $\Gamma/V$}
+
+Alternatively, Phase--1 may be interpreted as a metastable ``false vacuum'' of energy density $\rho_0$, while Phase--2 is a lower--energy vacuum with density $\rho_2<\rho_0$. Coleman--De~Luccia instantons then describe the nucleation of Phase--2 bubbles within Phase--1.
+
+Let $\epsilon = \rho_0 - \rho_2 > 0$ be the vacuum energy difference and $\sigma$ the wall tension (surface energy density). In the thin--wall approximation, the decay rate per unit four--volume is
+
+\begin{equation*}
+  \frac{\Gamma}{V}
+  \approx A\,\exp\!\left[-\Delta S_E\right],
+\end{equation*}
+
+with Euclidean action difference
+
+\begin{equation*}
+  \Delta S_E \simeq
+  \frac{27\pi^2 \sigma^4}{2\epsilon^3}.
+\end{equation*}
+
+Large $\sigma$ leads to strong suppression of the decay, while large energy difference $\epsilon$ reduces $\Delta S_E$ and enhances the decay rate.
+
+For a four--volume $V_4(t)$, the survival probability of Phase--1 is approximately
+
+\begin{equation*}
+  S(t)
+  \simeq \exp\!\left[-\left(\frac{\Gamma}{V}\right)V_4(t)\right],
+\end{equation*}
+
+so the cumulative probability that a bubble of Phase--2 has been nucleated by time $t$ is
+
+\begin{equation*}
+  P_{\mathrm{CDL}}(t)
+  = 1 - S(t)
+  = 1 - \exp\!\left[-\left(\frac{\Gamma}{V}\right)V_4(t)\right].
+\end{equation*}
+
+In an infinite Phase--1 spacetime with $\Gamma/V>0$, $P_{\mathrm{CDL}}(t)\to 1$ for sufficiently large $t$, indicating that Phase--1 is statistically unstable and eventually produces Phase--2 bubbles.
+
+\subsection{LQC corrections and effective tunnelling probability $P_{\mathrm{LQC}}$}
+
+Loop quantum cosmology modifies the WDW picture by incorporating quantum geometry effects. The effective Friedmann equation typically contains a correction factor of the form
+
+\begin{equation*}
+  H^2 = \frac{8\pi G}{3}\rho\left(1 - \frac{\rho}{\rho_{\mathrm{crit}}}\right),
+  \qquad
+  \rho_{\mathrm{crit}}\approx 0.41\,\rho_{\mathrm{Pl}},
+\end{equation*}
+
+leading to a ``bounce'' at $\rho=\rho_{\mathrm{crit}}$ instead of a classical singularity. At the level of the wave function, this can be captured by an effective potential $U_{\mathrm{eff}}(a)$ that replaces the classical $U(a)$.
+
+The tunnelling probability in this setting is again of WKB form,
+
+\begin{equation*}
+  P_{\mathrm{LQC}}
+  \sim \exp\!\left[
+    -2\int_0^{a_c^{\mathrm{eff}}}\sqrt{U_{\mathrm{eff}}(a)}\,\mathrm{d}a
+  \right],
+\end{equation*}
+
+but the detailed shape of $U_{\mathrm{eff}}(a)$ depends on the parameters of loop quantum gravity; closed--form expressions are rarely available and numerical analysis is typically required. In this work LQC is therefore treated as an indicative example of how quantum--geometric corrections could modify the Phase--1 $\rightarrow$ Phase--2 tunnelling process, rather than as a fully developed prediction.
+
+\subsection{An effective total escape probability}
+
+If global tunnelling and local nucleation are treated as independent channels, one can write an effective total probability for escaping from Phase--1 into Phase--2:
+
+\begin{equation*}
+  P_{\mathrm{tot}}(\rho_0,t)
+  \approx
+  1-\left[1-P_{\mathrm{tun}}(\rho_0)\right]
+     \exp\!\left[-\left(\frac{\Gamma}{V}\right)V_4(t)\right].
+\end{equation*}
+
+An LQC--modified channel can be included as an additional contribution to $\Gamma/V$. While this expression is heuristic, it captures the qualitative behaviour: for small $\rho_0$ and small $\epsilon$, both channels may be strongly suppressed, allowing Phase--1 to remain metastable over very long times; for large $\rho_0$ and/or large $\epsilon$, the barrier is reduced and both tunnelling and nucleation become more efficient, so escape to Phase--2 becomes highly probable.
+
+\section{Phase--2: Quantum Vacuum, Field Excitations and Particle Production}
+
+Phase--2 is defined as the regime in which quantum fields are well--defined on a background geometry, and both virtual and real particle excitations can occur.
+
+\subsection{Bogoliubov transformations and observer--dependent vacuum}
+
+In curved space--time, different observers (or different time slicings) define different notions of positive frequency and therefore different vacua. Two vacua are related by a Bogoliubov transformation
+
+\begin{equation*}
+  b_k = \alpha_k a_k + \beta_k a_k^\dagger,
+\end{equation*}
+
+and the expected particle number in mode $k$ is $|\beta_k|^2$ with respect to the $a_k$ vacuum. In Phase--1 all modes are assumed to satisfy $\beta_k=0$: the state is an absolute vacuum with no excitations. After the transition to Phase--2, the geometry and field dynamics typically produce nonzero $\beta_k$ for some modes, corresponding to real particle creation. This provides a precise sense in which the Absolute Vacuum Energy $\rho_0$ is converted into excitations of quantum fields.
+
+\subsection{Schwinger, Unruh, and Hawking effects}
+
+The Schwinger effect, Unruh radiation, and Hawking radiation are three distinct phenomena that illustrate the instability of the vacuum and the observer--dependence of particle content. These mechanisms share a similar mathematical structure (Bogoliubov mixing and emergent thermal spectra), yet occur in different physical settings. In the present model, they serve as examples showing that the quantum vacuum is not inert: under appropriate conditions, it can produce real particles, supporting the idea that Phase--2 is a dynamically active stage in which the initial vacuum energy is redistributed into matter, radiation, and residual vacuum energy.
+
+\section{Energy Conservation, the Hamiltonian Constraint, and the Role of $\rho_0$}
+
+In General Relativity, Newtonian--style global energy conservation is not generally well--defined for an expanding universe; instead, the physically meaningful statement is the local conservation law
+
+\begin{equation*}
+  \nabla_\mu T^{\mu\nu} = 0.
+\end{equation*}
+
+This expresses local energy--momentum conservation and its interplay with geometry, but does not guarantee a globally conserved scalar ``total energy''. Consequently, expressions such as ``the total energy in every cubic metre is conserved'' can be misleading.
+
+In the present model, energy conservation is discussed in terms of the Hamiltonian constraint
+
+\begin{equation*}
+  \mathcal{H}_{\text{geom}} + \mathcal{H}_{\text{matter}} = 0.
+\end{equation*}
+
+In Phase--1, $\mathcal{H}_{\text{matter}}$ represents only the vacuum energy $\rho_0$; in Phase--2, the same underlying energy budget is redistributed among vacuum energy $\rho_\Lambda$, matter $\rho_m$, and radiation $\rho_r$. The detailed microphysical mechanism by which $\rho_0$ splits into $\rho_\Lambda + \rho_m + \rho_r$ is not specified here and would require a concrete field--theoretic model. The present work confines itself to the statement that the Hamiltonian constraint is preserved while the decomposition of energy changes during the Phase--1 $\rightarrow$ Phase--2 transition and subsequent evolution.
+
+\section{Observations, Planck Data, and Testable Predictions}
+
+\subsection{Numerical consistency with Planck data}
+
+Planck 2018--2020 results yield the following approximate energy fractions for the present universe:
+
+\begin{itemize}
+  \item Dark energy: $\Omega_\Lambda \approx 0.6847 \pm 0.007$.
+  \item Total matter: $\Omega_m \approx 0.3153 \pm 0.004$.
+  \item Curvature: $\Omega_k \approx 0$ (consistent with flatness).
+\end{itemize}
+
+The Absolute Vacuum Energy $\rho_0$ can be parameterised such that its late--time decomposition into vacuum, matter, and radiation components is numerically consistent with these empirical values. However, this consistency does not constitute a proof that dark energy is exactly the remnant of the initial $\rho_0$; rather, it indicates that the model can be tuned so as not to contradict the known energy budget of the universe.
+
+\subsection{Potential observational signatures}
+
+The model suggests several potential (but at this stage speculative) observational signatures:
+
+\begin{itemize}
+  \item Small deviations in the CMB power spectrum at low multipoles (low--$\ell$ asymmetries) or at very high multipoles (high--$\ell$ deviations), which might reflect features of the Phase--1 $\rightarrow$ Phase--2 transition.
+  \item A very slow time evolution of $\Lambda(t)$, with $|\dot{\Lambda}/\Lambda|$ at most of order a tiny inverse cosmic time, detectable only by extremely precise measurements of supernova distances and other cosmological probes.
+  \item Tiny corrections to Casimir--type measurements or quantum fluctuation spectra that could, in principle, be sensitive to the underlying $\rho_0$.
+  \item In LQC--inspired scenarios, potential imprints of a bounce or quantum--geometric phase on the primordial power spectrum and the low--$\ell$ tail of the CMB.
+\end{itemize}
+
+These signatures remain hypothetical; they indicate directions where a more detailed version of the model might eventually produce quantitatively falsifiable predictions, particularly when combined with upcoming data from CMB--S4, DESI, Euclid, LISA, and related missions.
+
+\section{Discussion}
+
+The framework presented here replaces the vague notion of ``creation from nothing'' by a more precise and constrained scheme:
+
+\begin{equation*}
+  \text{Ontological nothingness (not modelled)} \;
+  \Rightarrow\;
+  \text{Phase--1: Absolute Vacuum} \;
+  \Rightarrow\;
+  \text{Phase--2: Quantum Vacuum} \;
+  \Rightarrow\;
+  \text{Classical $\Lambda$CDM--like universe}.
+\end{equation*}
+
+The Absolute Vacuum Phase is defined as a state with topology and positive vacuum energy $\rho_0$, but no field excitations. It is not a ``true nothingness'', yet it is as close as known physics allows to a physically meaningful ``minimal state''. The hypothesis that physical nothingness is impossible and that a vacuum phase must exist is therefore encoded directly in the model's axioms.
+
+The model's strengths include its conceptual coherence, the explicit role assigned to $\rho_0$, and the systematic use of modern quantum cosmology tools (WDW, Vilenkin, CDL, LQC, Bogoliubov transformations). Its main limitations are: (i) the Phase--1 $\rightarrow$ Phase--2 transition is described at the level of general WKB and instanton formulas; detailed numerical predictions require further work; (ii) the identification ``Nothing $\equiv$ Absolute Vacuum Phase'' is an explicit modelling choice, not a standard statement in the literature; (iii) the decomposition $\rho_0 \to \rho_\Lambda + \rho_m + \rho_r$ remains qualitative; and (iv) some tension remains between the ``creation from a vacuum'' picture and LQC's ``bounce from a previous phase'' scenarios.
+
+\section{Conclusion}
+
+This work proposes a model in which the universe does not originate from ontological nothingness but from an Absolute Vacuum Phase (Phase--1): a state with no excitations but with a strictly positive vacuum energy density $\rho_0>0$ and a defined space--time topology. Phase--1 is metastable and can transition to a Quantum Vacuum Phase (Phase--2) through global tunnelling, local vacuum decay, and possibly quantum--geometric mechanisms such as those in loop quantum cosmology. In Phase--2, quantum fields become dynamically active, vacuum fluctuations can produce real particles, and subsequent classical evolution leads to a universe qualitatively similar to the observed $\Lambda$CDM cosmology.
+
+Current observational data (e.g., Planck) are consistent with such a scenario at the level of the overall energy budget, but do not uniquely support it over other models; the proposal is best viewed as a speculative but structured framework linking philosophical intuitions about ``nothingness'' to modern quantum cosmology. Its future scientific value will depend on whether it can be developed to yield distinctive, testable predictions that can be confronted with upcoming high--precision cosmological observations.
+
+\end{document}

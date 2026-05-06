@@ -1,0 +1,104 @@
+@article{vilenkin1982,
+  author       = {Alexander Vilenkin},
+  title        = {Creation of universes from nothing},
+  journal      = {Physics Letters B},
+  year         = {1982},
+  volume       = {117},
+  pages        = {25--28},
+  doi          = {10.1016/0370-2693(82)90866-8}
+}
+
+@article{vilenkin1984,
+  author       = {Alexander Vilenkin},
+  title        = {Quantum creation of universes},
+  journal      = {Physical Review D},
+  year         = {1984},
+  volume       = {30},
+  number       = {2},
+  pages        = {509--511},
+  doi          = {10.1103/PhysRevD.30.509}
+}
+
+@article{hartle1983,
+  author       = {James B. Hartle and Stephen W. Hawking},
+  title        = {Wave function of the Universe},
+  journal      = {Physical Review D},
+  year         = {1983},
+  volume       = {28},
+  number       = {12},
+  pages        = {2960--2975},
+  doi          = {10.1103/PhysRevD.28.2960}
+}
+
+@article{coleman1980,
+  author       = {Sidney Coleman and Frank De Luccia},
+  title        = {Gravitational effects on and of vacuum decay},
+  journal      = {Physical Review D},
+  year         = {1980},
+  volume       = {21},
+  number       = {12},
+  pages        = {3305--3315},
+  doi          = {10.1103/PhysRevD.21.3305}
+}
+
+@book{birrell1982,
+  author       = {N. D. Birrell and P. C. W. Davies},
+  title        = {Quantum Fields in Curved Space},
+  publisher    = {Cambridge University Press},
+  year         = {1982},
+  address      = {Cambridge},
+  isbn         = {9780521278584}
+}
+
+@article{schwinger1951,
+  author       = {Julian Schwinger},
+  title        = {On gauge invariance and vacuum polarization},
+  journal      = {Physical Review},
+  year         = {1951},
+  volume       = {82},
+  number       = {5},
+  pages        = {664--679},
+  doi          = {10.1103/PhysRev.82.664}
+}
+
+@article{fixsen1996,
+  author       = {D. J. Fixsen and E. S. Cheng and J. M. Gales and J. C. Mather and R. A. Shafer and E. L. Wright},
+  title        = {The Cosmic Microwave Background Spectrum from the Full COBE FIRAS Data Set},
+  journal      = {The Astrophysical Journal},
+  year         = {1996},
+  volume       = {473},
+  pages        = {576--587},
+  doi          = {10.1086/178173}
+}
+
+@article{planck2018,
+  author       = {{Planck Collaboration} and N. Aghanim and Y. Akrami and M. Ashdown and J. Aumont and C. Baccigalupi and M. Ballardini and A. J. Banday and R. B. Barreiro and N. Bartolo and S. Basak and R. Battye and K. Benabed and J. R. Bond and J. Borrill and F. R. Bouchet and F. Boulanger and M. Bucher and C. Burigana and R. C. Butler and E. Calabrese and J. F. Cardoso and J. Carron and F. K. Hansen and D. L. Harrison and G. Helou and S. Henrot-Versill\'e and K. M. G\'orski and J. G. Bartlett and A. J. Banday},
+  title        = {Planck 2018 results. VI. Cosmological parameters},
+  journal      = {Astronomy \& Astrophysics},
+  year         = {2020},
+  volume       = {641},
+  pages        = {A6},
+  doi          = {10.1051/0004-6361/201833910}
+}
+
+@article{ashtekar2006,
+  author       = {Abhay Ashtekar and Tomasz Pawlowski and Parampreet Singh},
+  title        = {Quantum nature of the big bang: Improved dynamics},
+  journal      = {Physical Review D},
+  year         = {2006},
+  volume       = {74},
+  number       = {8},
+  pages        = {084003},
+  doi          = {10.1103/PhysRevD.74.084003}
+}
+
+@article{mukhanov1992,
+  author       = {Viatcheslav F. Mukhanov and H. A. Feldman and Robert H. Brandenberger},
+  title        = {Theory of cosmological perturbations},
+  journal      = {Physics Reports},
+  year         = {1992},
+  volume       = {215},
+  number       = {5-6},
+  pages        = {203--333},
+  doi          = {10.1016/0370-1573(92)90044-Z}
+}

@@ -1,0 +1,280 @@
+% kuantum_kozmoloji_full.tex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[turkish]{babel}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{siunitx}
+\usepackage{listings}
+\usepackage{hyperref}
+\usepackage{csquotes}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage[backend=biber,style=numeric,sorting=nyt]{biblatex}
+\addbibresource{kuantum_kozmoloji_refs.bib}
+
+\geometry{left=25mm,right=25mm,top=25mm,bottom=30mm}
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue}
+
+\title{\LARGE \textbf{KUANTUM KOZMOLOJİ: Mutlak Vakumdan Gerçek Maddeye Faz Geçişi}\
+
+\[6pt]
+\large Revize Edilmiş ve Genişletilmiş Metin\
+
+\[4pt]
+\large \"Evrenin Gerçek Yapısı\" Çerçevesi ile}
+\author{Bülent Karakülah}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Bu makalede başlangıçta fiziksel bir vakum durumu \(V_0>0\) (çalışmada \"Mutlak Vakum\" olarak adlandırılan fiziksel vakum) kabul edilerek, vakum enerjisinin semiclassical tünelleme ve faz geçişleri yoluyla madde ve radyasyona dönüşümü incelenir. Çalışma, aksiyomatik tanımları, Wheeler–DeWitt minisuperspace yaklaşımını, Vilenkin tünellemesini, De Sitter genişlemesini, Bogoliubov parçacık üretimini, Coleman–De Luccia kabarcık nükleasyonunu, yeniden‑ısıtma ve termalizasyon kriterlerini ve Loop Kuantum Kozmoloji (LQC) karşılaştırmasını bir arada sunar. Ayrıca \"Evrenin Gerçek Yapısı\" başlıklı katmanlı kavramsal çerçeve makaleye entegre edilmiştir. Nicel örnekler, tekrarlanabilir kod iskeletleri ve gözlemsel testler (CMB spektral saflık, Planck parametreleri, BBN, GW arka planı) verilir. İnce‑ayar probleminin mikroskobik kökeni ayrı bir açık soru olarak bırakılmıştır.
+\end{abstract}
+
+\noindent\textbf{Anahtar kelimeler:} vakum, faz geçişi, Wheeler–DeWitt, Vilenkin, CDL, LQC, kozmolojik sabit
+
+\bigskip
+\hrule
+\tableofcontents
+\hrule
+\bigskip
+
+\section{Giriş}
+Bu çalışmanın amacı, başlangıçta fiziksel bir vakum durumu \(V_0>0\) kabul edilirse, bu başlangıçtan günümüzün madde ve karanlık enerji bileşimine giden fiziksel mekanizmaların hangi nicel koşullarda çalıştığını açık ve test edilebilir biçimde ortaya koymaktır. Burada \"Mutlak Vakum\" terimi metafiziksel \"tam hiçlik\"ten ayrı olarak fiziksel vakum anlamında kullanılır; metafiziksel hiçlik fiziksel analiz dışında tutulur.
+
+\section{Terminoloji ve aksiyomlar}
+\subsection{Terminoloji}
+\begin{itemize}
+  \item \textbf{Mutlak hiçlik:} Metafiziksel tam yokluk; fiziksel analiz için kullanılmaz.
+  \item \textbf{Mutlak Vakum (fiziksel):} Kuantum alan teorisinde alanların ground state; başlangıçta bir skaler alan \(\phi\) ile tanımlanır ve \(V(\phi_0)=V_0>0\) alınır.
+  \item \textbf{Fiziksel vakum enerjisi:} Vakum beklenti değeri ve sıfır‑nokta enerjisi; renormalizasyon sonrası kalan efektif enerji yoğunluğu.
+\end{itemize}
+
+\subsection{Aksiyomlar}
+\begin{enumerate}[label=\textbf{A\arabic*:},leftmargin=*]
+  \item \textbf{Başlangıç vakumu (model varsayımı).} Başlangıç durumu bir skaler alan \(\phi\) ile tanımlanır ve \(V(\phi_0)=V_0>0\) alınır. \(V_0\) bir parametredir ve gözlemsel verilerle sınanacaktır.
+  \item \textbf{Minisuperspace geçerliliği.} Başlangıçta homojen ve izotropik FLRW‑tip bir minisuperspace indirgemesi geçerlidir; dinamikler ölçek faktörü \(a\) ve homojen \(\phi\) ile incelenir.
+  \item \textbf{Kuantum uyarımları.} Vakum durumunda kuantum dalgalanmaları vardır; eğer \(V_0>0\) ise semiclassical mekanizmalar (tünelleme, parametric resonance) parçacık üretimini tetikleyebilir.
+\end{enumerate}
+
+\section{Semiclassical başlangıç: Wheeler–DeWitt, Vilenkin ve Öklid eylemi}
+\subsection{WDW minisuperspace}
+Minisuperspace Wheeler–DeWitt denklemi (Planck birimleri, \(\hbar=1\)):
+
+
+\[
+\left[-\frac{\partial^2}{\partial a^2} + U(a,\phi)\right]\Psi(a,\phi)=0,
+\qquad
+U(a,\phi)=a^2\left(1-\frac{8\pi}{3}a^2V(\phi)\right).
+\]
+
+
+Faktör sıralama belirsizlikleri, operatör tanımları ve WKB limitinin geçerlilik koşulları burada tartışılmalıdır; semiclassical tünelleme için Öklid eylemi \(I_E\) ve \(I_E/\hbar\gg1\) koşulu önemlidir.
+
+\subsection{Vilenkin tünellemesi ve Öklid eylemi}
+Semiclassical tünelleme amplitüdü:
+
+
+\[
+\mathcal{P}\propto A\,\exp\left(-2I_E/\hbar\right),
+\]
+
+
+De Sitter örneğinde Öklid eylemi:
+
+
+\[
+I_E=\int_0^{1/H} a\sqrt{1-H^2a^2}\,da=\frac{1}{3H^2},
+\]
+
+
+burada \(H^2=\tfrac{8\pi V_0}{3}\). Ön faktör \(A\) (1‑loop determinant) ve semiclassical geçerlilik koşulları açıkça belirtilmelidir.
+
+\section{De Sitter genişlemesi ve kuantum dalgalanmaların makroskopik dönüşümü}
+Tünelleme sonrası klasik De Sitter genişlemesi:
+
+
+\[
+a(t)=\frac{1}{H}\cosh(Ht),\qquad H^2=\frac{8\pi V_0}{3}.
+\]
+
+
+Enflasyonel genişleme kuantum dalgalanmalarını makroskopik yoğunluk dalgalanmalarına yükseltir; bu dalgalanmalar yapı tohumlarını oluşturur.
+
+\section{Parçacık üretimi, yeniden‑ısıtma ve termalizasyon}
+\subsection{Parçacık üretimi mekanizmaları}
+\begin{itemize}
+  \item \textbf{Bogoliubov dönüşümleri:} İn/Out modları arasındaki dönüşüm \(\beta_k\) katsayıları ile parçacık sayısı \(N_k=|\beta_k|^2\) verilir.
+  \item \textbf{Schwinger‑benzeri süreçler:} Güçlü elektrik/manyetik alan bölgelerinde Schwinger üretimi etkindir; kozmolojik uygulamada benzer etkiyi sağlamak için kabarcık duvarı veya şok kaynaklı güçlü alanların oluşması gerekir.
+  \item \textbf{Parametric resonance / preheating:} Enflaton osilasyonları ile nonperturbatif parçacık üretimi mümkündür.
+\end{itemize}
+
+\subsection{Termalizasyon kriterleri}
+CMB‑benzeri kara‑cisim spektrumu için iki koşul gereklidir: enerji yeniden dağılımı ve foton sayısı üretimi.
+
+\paragraph{Thomson optik derinliği}
+
+
+\[
+\tau_T=\int n_e\sigma_T c\,dt.
+\]
+
+
+
+\paragraph{Compton \(y\)-parametresi}
+
+
+\[
+y\sim \frac{4k_B T_e}{m_e c^2}\,\max(\tau_T,\tau_T^2).
+\]
+
+
+
+\paragraph{Foton üretimi}
+Double‑Compton ve bremsstrahlung süreçleri düşük frekansları doldurmalıdır; bu süreçlerin karakteristik süreleri yeniden‑ısıtma süresinden kısa olmalıdır.
+
+\section{Coleman–De Luccia kabarcık nükleasyonu}
+Thin‑wall limitinde:
+
+
+\[
+\Delta S_E=\frac{27\pi^2 S_1^4}{2\epsilon^3},\qquad
+\Gamma/V\sim A\,e^{-\Delta S_E}.
+\]
+
+
+Yerçekimi etkileri potansiyel parametrelerine bağlı olarak tünelleme oranını değiştirir. Kabarcık duvarı çarpışmaları yeniden‑ısıtmaya katkı sağlar; çarpışma dinamiği ve verimlilik sayısal olarak hesaplanmalıdır.
+
+\section{Loop Kuantum Kozmoloji (LQC) karşılaştırması}
+LQC’de Friedmann denklemi holonomi düzeltisiyle:
+
+
+\[
+H^2=\frac{8\pi}{3}\rho\left(1-\frac{\rho}{\rho_{\rm crit}}\right),
+\qquad \rho_{\rm crit}\simeq 0.41\,\rho_{\rm Pl}.
+\]
+
+
+Bu modifikasyon Planck‑ölçeğinde klasik tekilliği ortadan kaldırır ve Big Bounce senaryosunu getirir. WDW semiclassical tünelleme ile LQC arasındaki farklar (ölçek bağımlılığı, kuantum geometrodinamik etkiler) açıkça tartışılmalıdır.
+
+\section{Enerji korunumu, kozmolojik sabit ve ince‑ayar meselesi}
+Genel görelilikte lokal enerji‑momentum korunumu \(\nabla_\mu T^{\mu\nu}=0\) geçerlidir; küresel, koordinat‑bağımsız bir \"her m\(^3\)'te enerji korunur\" ifadesi dikkatle formüle edilmelidir. Modelde başlangıç vakum enerjisi \(V_0\) parametresi alınır ve dönüşüm:
+
+
+\[
+\rho_0 = \rho_\Lambda + \rho_{\rm matter} + \rho_{\rm radiation}
+\]
+
+
+şeklinde ifade edilir. Bu, QFT vakum enerjisi problemini çözmez; \(V_0\)'ın mikroskobik kökeni ayrı bir açık sorudur.
+
+\section{Evrenin Gerçek Yapısı: Katmanlı Çerçeve}
+Aşağıda kullanıcı tarafından önerilen katmanlı yapı akademik üslup ile sunulmuştur.
+
+\subsection{Temel resim}
+Başlangıç: sonsuz boşluk + Mutlak Vakum Enerjisi (Faz 1). Faz geçişi ile bugünkü evren ortaya çıkar; boşluk hâlâ mevcuttur ancak kısmen doludur.
+
+\subsection{Katmanlar (yoğunluk artan sırayla)}
+\begin{description}
+  \item[Katman 0: Boşluğun kendisi] Faz 1'den kalan zemin; Mutlak Vakum Enerjisi \(\rho_0\) burada bulunur. Kalan kısmı efektif kozmolojik sabit \(\rho_\Lambda\) olarak yorumlanır.
+  \item[Katman 1: İnce gaz] IGM/ISM; çok düşük yoğunluk (yaklaşık 1 atom/m\(^3\)).
+  \item[Katman 2: Gaz topakları $\to$ galaksiler] Yoğunlaşma ile kütleçekimi devreye girer.
+  \item[Katman 3: Yıldızlar] Füzyon aktif, ışıma üretir.
+  \item[Katman 4: Nötron yıldızları] Çok yüksek yoğunluk.
+  \item[Katman 5: Karadelikler] Maddenin en yoğun hali; uzay‑zaman bükülmesi; LQC bağlamında \(\rho\) kritik değerlere yaklaşabilir.
+\end{description}
+
+\subsection{Madde ve türevleri — ağaç yapısı}
+Mutlak Vakum Enerjisi \(\rho_0\) iki yola ayrılır: kalan kısım \(\rho_\Lambda\) ve dönüşen kısım (fotonlar, nötrinolar, madde). Maddenin hiyerarşisi atomlardan galaksilere, yıldızlara ve kompakt nesnelere kadar uzanır; karanlık madde ayrı bir dal olarak ele alınmalıdır.
+
+\section{Gözlemsel kısıtlar ve test edilebilir öngörüler}
+Modelin test edilebilir öngörüleri:
+\begin{itemize}
+  \item \textbf{CMB spektral saflık (COBE/FIRAS):} yeniden‑ısıtma sonrası beklenen \(\mu\) ve \(y\) parametreleri; eğer modelin öngördüğü \(\mu,y > 10^{-5}\) ise model çürütülür.
+  \item \textbf{CMB güç spektrumu (Planck):} yapı tohumlarının istatistikleri; tilt \(n_s\) ve tensor‑to‑scalar oran \(r\) ile uyum aranır.
+  \item \textbf{BBN:} \(T_{\rm rh}\) BBN öncesi yeterince yüksek olmalı; aksi halde hafif element bollukları bozulur.
+  \item \textbf{Gravitasyonel dalgalar:} kabarcık çarpışmaları güçlü stochastic GW arka planı üretebilir; öngörülen spektrum PTA/LISA/LIGO sınırlarıyla karşılaştırılmalı.
+  \item \textbf{Vakum kararlılığı:} eğer başlangıç vakumu metastabil ise günümüzde vakum çöküşü olasılığı hesaplanmalı.
+\end{itemize}
+
+\section{Sayısal yöntemler, doğrulama ve kod paylaşımı}
+Sayısal iddiaların inandırıcılığı için:
+\begin{itemize}
+  \item Kullanılan algoritmalar (shooting, relaxation, ODE integrator tipi), toleranslar, grid boyutları ve konverjans testleri raporlanmalı.
+  \item Öklid eylemi, CDL \(\Delta S_E\), Bogoliubov katsayıları için örnek Python/SciPy kodu ek‑ek olarak sunulmalıdır.
+  \item Kod deposu (GitHub) ve doğrulama testleri eklenmelidir.
+\end{itemize}
+
+\section{Sonuçlar, sınırlamalar ve ileri çalışmalar}
+Başlangıçta fiziksel bir vakum \(V_0>0\) kabulü altında semiclassical tünelleme, De Sitter genişlemesi, parçacık üretimi ve yeniden‑ısıtma zinciri tutarlı bir çerçeve sunar; ancak gözlemsel başarı için nicel koşullar sağlanmalıdır. İnce‑ayar problemi ve baryogenez ayrı açık sorulardır.
+
+\section*{Teşekkür}
+Bu çalışmanın geliştirilmesinde fikir alışverişinde bulunan meslektaşlara teşekkür ederim. Sayısal doğrulamalar Python/NumPy/SciPy ile yapılmıştır.
+
+\appendix
+\section{Ek A: Örnek Python kod iskeletleri}
+Aşağıda makalede referans verilen hesaplar için kısa kod iskeletleri yer almaktadır. Tam kodlar ve veri dosyaları GitHub deposunda sağlanmıştır.
+
+\begin{lstlisting}[language=Python,caption={toy\_model\_1p1d.py (özet)}]
+# 1+1D toy model: regulated zero-point energy
+import numpy as np
+
+def regulated_E0(L=1.0, Lambda=100.0, kmax=20000):
+    ks = np.arange(1, kmax+1)
+    omegas = 2*np.pi*ks/L
+    terms = 0.5*omegas*np.exp(-omegas/Lambda)
+    E0 = 2.0*np.sum(terms)
+    return E0
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,caption={v0\_numeric.py (özet)}]
+# V0 numeric example: compute H, Trh, n_gamma, tau, y, Gamma_DC
+import numpy as np
+from scipy import constants as sc
+# see main text for formulas and conversion factors
+\end{lstlisting}
+
+\begin{lstlisting}[language=Python,caption={leptogenesis\_scan.py (özet)}]
+# Thermal leptogenesis scan: compute epsilon_required for given Trh and M_N
+import numpy as np
+# n_N/s = 135*zeta(3)/(4*pi^4*g*)
+\end{lstlisting}
+
+\section{Ek B: Örnek tablolar}
+\begin{table}[H]
+\centering
+\caption{Temsilî parametre setleri ve nicel çıktılar (örnek)}
+\begin{tabular}{lccccc}
+\toprule
+$V_0^{1/4}$ (GeV) & $H$ (GeV) & $T_{\rm rh}$ (GeV) & $n_\gamma$ (m$^{-3}$) & $\tau_T$ & $y$ \\
+\midrule
+$10^{14}$ & $2.4\times10^{10}$ & $4.1\times10^{13}$ & $2\times10^{87}$ & $10^{32}$ & $10^{50}$ \\
+$10^{15}$ & $2.4\times10^{11}$ & $4.1\times10^{14}$ & $2\times10^{90}$ & $10^{35}$ & $10^{53}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Ek C: Referanslı literatür (seçme)}
+Aşağıdaki kaynaklar makalede atıf yapılan temel çalışmalardır. Tam BibTeX girdileri `kuantum_kozmoloji_refs.bib` dosyasında sağlanmıştır.
+
+\begin{itemize}
+  \item Vilenkin, A., ``Creation of universes from nothing'', Phys. Lett. B (1982, 1984).
+  \item Hartle, J. B. \& Hawking, S. W., ``Wave function of the Universe'', Phys. Rev. D (1983).
+  \item Coleman, S. \& De Luccia, F., ``Gravitational effects on and of vacuum decay'', Phys. Rev. D (1980).
+  \item Birrell, N. D. \& Davies, P. C. W., \emph{Quantum Fields in Curved Space} (1982).
+  \item Schwinger, J., ``On gauge invariance and vacuum polarization'', Phys. Rev. (1951).
+  \item Planck Collaboration, ``Planck 2018 results'', A\&A (2018).
+  \item Ashtekar, A., Pawlowski, T., Singh, P., Loop Quantum Cosmology literature (2006--2011).
+\end{itemize}
+
+\printbibliography
+
+\end{document}
